@@ -6,7 +6,7 @@ $ git clone -b thesis_version https://github.com/fernnf/vsdnemul.git
 
 2.    INSTALAÇÃO:
 
-Para realizar a instalação do vSDNEmul é substancial o uso do Sistema Operacional Linux (4.3 ou posterior) e o Python (3.6 ou posterior). Para auxiliar a instalação segue o video de instalação (https://www.youtube.com/watch?v=WLKJm7KhurI) .
+Para realizar a instalação do vSDNEmul é substancial o uso do Sistema Operacional Linux (4.3 ou posterior) e o Python (3.6 ou posterior). Para auxiliar a instalação segue o [video de instalação](https://www.youtube.com/watch?v=WLKJm7KhurI)
 
 De início é necessário verificar se os requisitos de software necessários para o uso da ferramenta estão instalados na máquina. Os requisitos são:
 
