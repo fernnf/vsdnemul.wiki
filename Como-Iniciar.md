@@ -1,9 +1,10 @@
-1. DOWNLOAD:
+1.    DOWNLOAD:
+
 Para realizar o download é simples, basta  clonar o repositório Git através de linha de comando:
 
 $ git clone -b thesis_version https://github.com/fernnf/vsdnemul.git 
 
-2. INSTALAÇÃO:
+2.    INSTALAÇÃO:
 
 Para realizar a instalação do vSDNEmul é substancial o uso do Sistema Operacional Linux (4.3 ou posterior) e o Python (3.6 ou posterior). Para auxiliar a instalação segue o video de instalação (https://www.youtube.com/watch?v=WLKJm7KhurI) .
 
