@@ -6,14 +6,14 @@ $ git clone -b thesis_version https://github.com/fernnf/vsdnemul.git
 
 2.    INSTALAÇÃO:
 
-Para realizar a instalação do vSDNEmul é substancial o uso do Sistema Operacional Linux (4.3 ou posterior) e o Python (3.6 ou posterior). Para auxiliar a instalação segue o [video de instalação](https://www.youtube.com/watch?v=WLKJm7KhurI)
+Para realizar a instalação do vSDNEmul é substancial o uso do Sistema Operacional Linux (4.3 ou posterior) e o Python (3.6 ou posterior). Para auxiliar a instalação segue o [video de instalação](https://www.youtube.com/watch?v=WLKJm7KhurI)..
 
 De início é necessário verificar se os requisitos de software necessários para o uso da ferramenta estão instalados na máquina. Os requisitos são:
 
-Docker (17.12.0-ce ou posterior)
-OpenvSwitch (2.9 ou posterior)
-IPRoute2 (4.11.0 ou posterior)
-Ryu (4.28 ou posterior)
+* Docker (17.12.0-ce ou posterior)
+* OpenvSwitch (2.9 ou posterior)
+* IPRoute2 (4.11.0 ou posterior)
+* Ryu (4.28 ou posterior)
 
 
 Caso não estejam instalados os itens ou parte deles, é necessário executar os comandos a seguir para que ocorra a instalação dos softwares necessários para executar corretamente a biblioteca vSDNEmul. Primeiro acessar o diretório e depois instalar os requisitos:
