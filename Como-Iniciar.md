@@ -18,28 +18,32 @@ De início é necessário verificar se os requisitos de software necessários pa
 
 Caso não estejam instalados os itens ou parte deles, é necessário executar os comandos a seguir para que ocorra a instalação dos softwares necessários para executar corretamente a biblioteca vSDNEmul. Primeiro acessar o diretório e depois instalar os requisitos:
 
- `cd vsdnemul`
-
- `pip3 install -r requirements.txt`
+ ```
+cd vsdnemul
+pip3 install -r requirements.txt
+```
 
 Entretanto, caso os softwares estejam de acordo com o necessário, então basta seguir a instalação. Primeiro acessar o diretório vsdnemul e, em seguida,  executar o comando de instalação da biblioteca vSDNEmul.
 
- ` cd vsdnemul`
-
- `./install.sh all`
+ ```
+ cd vsdnemul
+./install.sh all
+```
 
 Se a instalação ocorreu de maneira adequada, é possível utilizar a ferramenta e executar topologias. Para testar se o vSDNEmul estar funcionando, basta acessar o diretório de exemplos e executar uma das topologias presentes nele.
 
- `cd examples`
-
- `sudo python3 script.py`
+ 
+```
+cd examples
+sudo python3 script.py
+```
  
 Se ocorrer algum erro de inicialização da topologia ou ser fechada forçadamente, os comandos que solucionam esses problemas são
 
-`docker stop $(docker ps -a -q)`
-
-`docker rm $(docker ps -a -q)`
-
-`rm -rf /var/run/netns/`
+```
+docker stop $(docker ps -a -q)
+docker rm $(docker ps -a -q)
+rm -rf /var/run/netns/
+```
 
 E assim é possível rodar a topologia novamente.
